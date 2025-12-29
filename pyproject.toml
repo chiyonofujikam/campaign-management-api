@@ -1,0 +1,11 @@
+[project]
+name = "campaign-management-api"
+version = "0.1.0"
+description = "A RESTful API for managing campaigns built with FastAPI following MVC architecture"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.128.0",
+    "sqlmodel>=0.0.31",
+    "uvicorn[standard]>=0.40.0",
+]
